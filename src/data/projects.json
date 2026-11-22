@@ -9,6 +9,11 @@
 				"url": "https://store.steampowered.com/app/3928180/Logistik/"
 			},
 			{
+				"name": "Itch.io",
+				"icon": "/img/itch.webp",
+				"url": "https://elanis.itch.io/logistik"
+			},
+			{
 				"name": "Press Kit",
 				"icon": "/img/press.webp",
 				"url": "https://cloud.dysnomia.studio/d/1c2655e08e3d4ce4b354/"
